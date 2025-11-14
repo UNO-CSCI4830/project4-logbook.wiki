@@ -7,7 +7,9 @@ What went well
 * Main infrastructure of the project has been laid out
 * Login page has been implemented
 * Appliance dashboard frontend implemented (locally)
-* Sprint Demo is done
+* Sprint Demo is done, with frontend and backend: yay Teamwork!
+* Leading up to demo, communication and teamwork improved. 
+
 
 
 What did not go well/ Can be improved on
