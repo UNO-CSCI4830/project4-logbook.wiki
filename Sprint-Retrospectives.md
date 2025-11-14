@@ -1,5 +1,6 @@
 Sprint 1 Retro - 9/13/2025 9:30pm
-Attendance: Keerthi, Ashley, Edwin, Scott
+
+> Attendance: Keerthi, Ashley, Edwin, Scott
 
 
 What went well
