@@ -30,3 +30,4 @@ Action Items for the next sprint
 * File Upload feature need to be implemented (Ashley)
 * Categories feature need to be implemented (Keerthi on backend)
 * Meeting Reminders - day before and/or day of the meeting (Keerthi)
+* Everyone must communicate their attendance to the meeting dates, and if absent, post a discord message with a progress update. 
