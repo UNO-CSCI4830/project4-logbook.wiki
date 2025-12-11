@@ -20,3 +20,15 @@ Week 3 Nov 24 - Thanksgiving
 Week 4 Dec 1 - Final Testing
 
 Week of Dec 8th - Final Project Presentation - December 11th
+
+---
+
+Team Roles: 
+
+* Team leader: Coordinate the distribution and assignment of work and serve as the point of contact. - Ashley 
+* Scribe: Record meeting notes.  - Keerthi 
+* Architect: Main designer/technical lead. 
+* Quality assurance: Main testing lead. -  Everyone
+* Tech support: Support and educate the team on the computing environment. - Edwin 
+* Software developer: Participate in requirements, design, implementation and testing of Software.  - Everyone 
+
